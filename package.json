@@ -1,0 +1,16 @@
+{
+  "name": "projectbia",
+  "version": "1.0.0",
+  "description": "Bot Discord de design automatizado com ChatGPT + DALL-E para redes sociais",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "node --watch src/bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "openai": "^4.73.1",
+    "dotenv": "^16.4.5",
+    "sharp": "^0.33.5"
+  }
+}
